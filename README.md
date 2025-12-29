@@ -15,7 +15,7 @@ A modular system for displaying cute ghost-wolf emojis and text on 2.13" e-paper
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ghost-wolf-epaper.git
+git clone https://github.com/0x13v/ghost-wolf-epaper.git
 cd ghost-wolf-epaper
 
 # Install dependencies
