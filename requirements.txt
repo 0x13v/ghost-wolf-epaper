@@ -1,0 +1,18 @@
+# Ghost-Wolf E-Paper Display Dependencies
+
+# Core dependencies
+Pillow>=10.0.0
+
+# Optional: Waveshare e-paper driver (uncomment if using Waveshare hardware)
+# waveshare-epd
+
+# Optional: RPi.GPIO for Raspberry Pi (uncomment if using RPi)
+# RPi.GPIO>=0.7.1
+
+# Optional: spidev for SPI communication (uncomment if needed)
+# spidev>=3.5
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
